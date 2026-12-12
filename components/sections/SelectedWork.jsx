@@ -9,11 +9,13 @@ import CaseDiagram from "@/components/diagrams/CaseDiagram";
 import InvoiceOrchestration from "@/components/diagrams/InvoiceOrchestration";
 import AutomationDiagram from "@/components/diagrams/AutomationDiagram";
 import MeridianDiagram from "@/components/diagrams/MeridianDiagram";
+import FolioDiagram from "@/components/diagrams/FolioDiagram";
 
 const COMPONENTS = {
   meridian: MeridianDiagram,
   orchestration: InvoiceOrchestration,
   automation: AutomationDiagram,
+  folio: FolioDiagram,
 };
 
 function Visual({ cs }) {

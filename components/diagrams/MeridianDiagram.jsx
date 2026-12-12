@@ -3,7 +3,7 @@ import NodeGraph from "./NodeGraph";
 
 // Vertical rebuild of the Meridian architecture so it stays legible beside the
 // write-up: request -> plan -> parallel provider fan-out -> claim graph ->
-// grounded synth -> RAGAS eval gate -> report.
+// grounded synth -> NLI verify + repair -> deterministic publish gate -> report.
 
 const SP = 260;
 const PW = 196; // provider node width
@@ -21,8 +21,9 @@ const nodes = [
 
   { id: "graph", x: SP, y: 454, cat: "graph", badge: "CG", title: "claim graph", sub: "link · contradict" },
   { id: "synth", x: SP, y: 534, cat: "provider", badge: "SY", title: "synth", sub: "grounded condense", hot: true },
-  { id: "eval", x: SP, y: 614, cat: "trigger", badge: "EV", title: "eval", sub: "RAGAS gate", hot: true },
-  { id: "report", x: SP, y: 694, cat: "report", badge: "RP", title: "report", sub: "3 deliverables" },
+  { id: "verify", x: SP, y: 614, cat: "ai", badge: "NL", title: "verify", sub: "NLI entailment · repair", hot: true },
+  { id: "gate", x: SP, y: 694, cat: "trigger", badge: "GT", title: "gate", sub: "deterministic publish rules" },
+  { id: "report", x: SP, y: 774, cat: "report", badge: "RP", title: "report", sub: "3 deliverables" },
 ];
 
 const providers = ["gemini", "opus", "sonnet", "oai", "deepseek", "pplx"];
@@ -30,14 +31,14 @@ const edges = [
   ["req", "plan"],
   ...providers.map((p) => ["plan", p]),
   ...providers.map((p) => [p, "graph"]),
-  ["graph", "synth"], ["synth", "eval"], ["eval", "report"],
+  ["graph", "synth"], ["synth", "verify"], ["verify", "gate"], ["gate", "report"],
 ];
 
 const MeridianDiagram = () => (
   <NodeGraph
     title="multi-provider deep research"
-    subtitle="claim graph · RAGAS gate"
-    vb={{ w: 520, h: 742 }}
+    subtitle="claim graph · NLI-verified"
+    vb={{ w: 520, h: 822 }}
     nodes={nodes}
     edges={edges}
   />
