@@ -12,18 +12,7 @@ const About = () => {
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-10 xl:gap-16 items-start">
           <Reveal className="lg:col-span-1">
-            <div className="relative w-full max-w-[280px] mx-auto lg:mx-0">
-              <div className="absolute -inset-3 rounded-2xl border border-accent/20" aria-hidden="true" />
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src="/assets/profile.jpg"
-                alt="Sameer Malek"
-                className="relative rounded-2xl w-full object-cover"
-                loading="lazy"
-              />
-            </div>
-
-            <div className="mt-10 max-w-[280px] mx-auto lg:mx-0">
+            <div className="max-w-[280px] mx-auto lg:mx-0">
               <p className="text-white/40 uppercase text-[11px] tracking-widest mb-3">Education</p>
               <p className="text-white font-medium text-sm">{education.school}</p>
               <p className="text-white/55 text-sm mt-0.5">{education.program}</p>
