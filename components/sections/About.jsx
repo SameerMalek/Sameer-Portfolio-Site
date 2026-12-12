@@ -16,7 +16,7 @@ const About = () => {
               <div className="absolute -inset-3 rounded-2xl border border-accent/20" aria-hidden="true" />
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/assets/profile3.png"
+                src="/assets/profile.jpg"
                 alt="Sameer Malek"
                 className="relative rounded-2xl w-full object-cover"
                 loading="lazy"
