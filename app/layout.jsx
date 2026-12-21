@@ -15,7 +15,7 @@ export const metadata = {
   metadataBase: new URL("https://sameer-portfolio-site.vercel.app"),
   title: "Sameer Malek | Forward-Deployed AI Engineer, Calgary",
   description:
-    "I build production-grade, secure AI systems, then stay long enough to watch real businesses run on them. Co-Founder and CIO of Orchestrator AI Systems in Calgary, working forward-deployed: embedded inside client businesses, shipping production AI, agent, and vision systems end to end.",
+    "I build production-grade, secure AI systems, then stay long enough to watch real businesses run on them. Co-Founder and CIO of Orchestrator AI Systems in Calgary, working forward-deployed inside client businesses, shipping production AI, agent, and vision systems end to end.",
   keywords: [
     "Forward-Deployed Engineer",
     "AI Engineer",
